@@ -1,7 +1,7 @@
 Welcome to the Python-R_Showcase wiki!
 
 Files: 
-  1) "Bond yields and sell your soul to the Devil"
+  $1)$ "Bond yields and sell your soul to the Devil"
   2) "Discrete version of McCall and three-period optimization"
   3) "Dynamic Programming with Markov Matrices"
   4) "Economic Effects of a Year-Long Lockdown"
