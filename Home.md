@@ -12,3 +12,13 @@ Files:
   9) "Working with Markov Chains". 
 
 are all done in Python and are part of a Dynamic Stochastic Modeling class I took during the winter quarter of 2023 in which we went over finite Markov chains, linear state space models, dynamic programming, rational expectations equilibrium, Markov perfect equilibrium, Stackelberg plans, general equilibrium under certainty and uncertainty, Arrow securities, consumption-based asset pricing, incomplete markets.
+
+Files:
+1) Rmarkdown-Code-Replication--2
+2) Rmarkdown-Code-Replication—6
+3) Rmarkdown-Code-Replication-9
+
+are all done in R and are part of an Advanced Econometrics class I took during the fall quarter of 2022 in which we went over the linear regression model, confidence and prediction intervals, hypothesis testing, the generalized regression model and heteroscedasticity, identification and causal inference: randomization, regression, instrumental variables, regression discontinuity, differences in differences.
+
+
+
